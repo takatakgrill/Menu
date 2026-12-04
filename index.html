@@ -792,9 +792,18 @@
       `).join('');
 
       document.getElementById('modalExtras').innerHTML = options.extras.map(option => {
-        const priceText = option.price === null
-          ? '(price to confirm)'
-          : `<span class="font-bold text-brand">+money(finalPrice(option.price))</span><spanclass="line-throughtext-stone-400">{money(option.price)}</span>`;
+const priceText = option.price === null
+  ? '(price to confirm)'
+  : `
+	<span class="font-bold text-brand">
+  	+${money(finalPrice(option.price))}
+	</span>
+	<span class="line-through text-stone-400 ml-1">
+  	${money(option.price)}
+	</span>
+  `;
+
+
 
         return `
           <label class="flex items-center justify-between rounded-xl border border-stone-200 p-2.5 cursor-pointer hover:bg-stone-50">
