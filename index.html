@@ -1,10 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taka Tak Grill | Menu & Ordering</title>
+  <title>Taka Tak Grill | Halal Fast Food & Grill</title>
+
+  <!-- Google Fonts for Appetite-Driven Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
 
@@ -15,10 +20,14 @@
     tailwind.config = {
       theme: {
         extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Oswald"', 'sans-serif'],
+          },
           colors: {
             brand: {
               DEFAULT: '#b91c1c',
-              dark: '#991b1b',
+              dark: '#7f1d1d',
               light: '#ef4444',
               accent: '#f59e0b'
             }
@@ -28,436 +37,444 @@
     };
   </script>
 
+  <style>
+    /* Hide scrollbar for horizontal category pills while allowing smooth scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
 </head>
-<body class="min-h-screen flex flex-col bg-gray-50 font-sans text-gray-800 antialiased">
 
-<!-- Hero Banner -->
-<section class="bg-gradient-to-r from-red-900 via-red-700 to-orange-500 text-white">
-  <div class="max-w-7xl mx-auto px-4 py-3 md:py-8 text-center">
+<body class="min-h-screen flex flex-col bg-stone-100 font-sans text-gray-800 antialiased pb-20 lg:pb-0">
 
-    <h1 class="text-xl md:text-4xl font-extrabold">
-      TAKA TAK GRILL
-    </h1>
-
-    <p class="text-sm md:text-lg opacity-90 mt-1">
-      Halal Fast Food
-    </p>
-
-    <p class="mt-1 text-yellow-200 font-semibold text-xs md:text-base">
-      Direct Orders Get 10% OFF
-    </p>
-
-  </div>
-</section>
-
-<!-- Address Bar -->
-<div class="border-b border-gray-800 bg-gray-900 px-4 py-2 text-xs text-gray-300">
-  <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 sm:flex-row">
-
-    <div class="flex items-center gap-2 text-center sm:text-left">
-      <i class="fa-solid fa-location-dot text-brand-accent"></i>
-      <span>
-        WORKSHOP 11 7/F BLOCK B VERISTRONG INDUSTRIAL CENTRE NO. 34-36 AU PUI WAN ST NT
-      </span>
-    </div>
-
-    <span>
-      <i class="fa-regular fa-clock mr-1 text-brand-accent"></i>
-      Hours: 11:30 AM – 9:30 PM
-    </span>
-
-  </div>
-</div>
-
-<!-- Contact & Social Bar -->
-<div class="bg-gradient-to-r from-gray-900 via-brand-dark to-gray-900 text-white py-3">
-  <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-3 px-4">
-
-    <a href="tel:+85251612730"
-       class="flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-xs font-semibold hover:bg-white/20">
-      <i class="fa-solid fa-phone text-brand-accent"></i>
-      +852 5161 2730
-    </a>
-
-    <a href="tel:+85254407867"
-       class="flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-xs font-semibold hover:bg-white/20">
-      <i class="fa-solid fa-phone text-brand-accent"></i>
-      +852 5440 7867
-    </a>
-
-    <div class="flex items-center gap-2 rounded-lg border border-white/10 bg-black/30 px-3 py-2 text-xs">
-
-      <span class="text-gray-300">Find us on:</span>
-
-      <a href="https://instagram.com/takatakgrill786"
+  <!-- Top Info & Location Bar -->
+  <div class="bg-stone-950 px-4 py-2 text-xs text-stone-300 border-b border-white/10">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-1.5 sm:flex-row">
+      <a href="https://maps.google.com/?q=VERISTRONG+INDUSTRIAL+CENTRE+34-36+AU+PUI+WAN+ST+NT+Hong+Kong"
          target="_blank"
-         class="rounded bg-gradient-to-r from-pink-500 to-purple-600 px-2 py-1 text-[10px] font-bold text-white">
-         Instagram
+         class="flex items-center gap-2 text-center hover:text-amber-400 transition sm:text-left">
+        <i class="fa-solid fa-location-dot text-brand-accent"></i>
+        <span>WORKSHOP 11, 7/F BLOCK B, VERISTRONG INDUSTRIAL CENTRE, 34-36 AU PUI WAN ST, NT</span>
       </a>
 
-      <a href="https://utl.mykeeta.com/Yk6BmoMz"
-         target="_blank"
-         class="rounded bg-yellow-400 px-2 py-1 text-[10px] font-bold text-black">
-         KeeTa
-      </a>
-
-      <a href="https://www.foodpanda.hk/restaurant/o36s/taka-tak-grill-halal-food"
-         target="_blank"
-         class="rounded bg-pink-600 px-2 py-1 text-[10px] font-bold text-white">
-         Foodpanda
-      </a>
-
+      <span class="flex items-center gap-1.5 font-medium text-stone-200">
+        <i class="fa-regular fa-clock text-brand-accent"></i>
+        Open Daily: 11:30 AM – 9:30 PM
+      </span>
     </div>
-
-  </div>
-</div>
-
-<main class="mx-auto grid w-full max-w-7xl flex-grow grid-cols-1 gap-8 px-4 py-6 sm:px-6 lg:grid-cols-3 lg:px-8">
-
-<section class="space-y-6 lg:col-span-2" aria-label="Restaurant menu">
-
-<!-- Instagram Promo Card -->
-<div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-pink-600 via-red-500 to-orange-500 p-4 md:p-6 shadow-xl">
-
-  <div class="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-white/10"></div>
-  <div class="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-white/10"></div>
-
-  <div class="relative z-10 text-center text-white">
-
-    <div class="inline-block rounded-full bg-white/20 px-4 py-1 text-xs font-bold uppercase tracking-wider">
-      🔥 Daily Specials
-    </div>
-
-    <h2 class="mt-3 text-lg md:text-2xl font-extrabold">
-      Follow Us for Daily Deals & Giveaways
-    </h2>
-
-    <p class="mt-3 text-sm text-white/90">
-      Exclusive discounts, flash deals, giveaways and new menu launches are announced on Instagram.
-    </p>
-
-    <a href="https://instagram.com/takatakgrill786"
-       target="_blank"
-       class="mt-5 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-pink-600 shadow-lg">
-       📸 Follow @takatakgrill786
-    </a>
-
-    <p class="mt-2 text-xs text-white/80">
-      New items • Flash deals • Giveaways
-    </p>
-
   </div>
 
-</div>
-
-    <!-- Search & Categories -->
-<div class="rounded-xl border border-gray-100 bg-white p-4 shadow-sm">
-  <div class="flex flex-col items-center justify-between gap-3 sm:flex-row">
-
-    <label class="relative w-full sm:w-64">
-      <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
-        <i class="fa-solid fa-magnifying-glass"></i>
-      </span>
-
-      <input
-        id="searchInput"
-        type="search"
-        placeholder="Search menu items..."
-        class="w-full rounded-lg border border-gray-200 bg-gray-50 py-2 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand">
-    </label>
-
-    <div id="categoryButtons"
-         class="flex w-full gap-2 overflow-x-auto text-xs font-semibold sm:w-auto">
+  <!-- Upgraded Hero Banner with Food Photography Overlay -->
+  <header class="relative overflow-hidden bg-stone-900 text-white">
+    <!-- Background Grill Image -->
+    <div class="absolute inset-0 bg-cover bg-center opacity-35"
+         style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80');">
     </div>
+    <!-- Dark Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-stone-950/95 via-red-950/85 to-stone-900/90"></div>
 
-  </div>
-</div>
+    <div class="relative z-10 mx-auto max-w-7xl px-4 py-8 md:py-12">
+      <div class="flex flex-col items-center text-center">
+        <!-- Trust & Promo Badges -->
+        <div class="mb-3 flex flex-wrap items-center justify-center gap-2">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-1 text-xs font-bold text-emerald-300">
+            <i class="fa-solid fa-circle-check"></i> 100% Halal
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 px-3 py-1 text-xs font-bold text-amber-300">
+            <i class="fa-solid fa-tag"></i> 10% OFF Direct Orders
+          </span>
+        </div>
 
-<!-- Menu Container -->
-<div id="menuContainer" class="space-y-8"></div>
+        <h1 class="font-display text-4xl md:text-6xl font-bold uppercase tracking-wide text-white drop-shadow-md">
+          Taka Tak <span class="text-brand-accent">Grill</span>
+        </h1>
 
-<p id="noResults"
-   class="hidden rounded-xl bg-white p-8 text-center text-sm text-gray-500 shadow-sm">
-  No menu items match your search.
-</p>
+        <p class="mt-2 max-w-xl text-sm md:text-base text-stone-200">
+          Charcoal-grilled kebabs, loaded wraps, smash burgers & sizzling platters made fresh to order.
+        </p>
 
-</section>
+        <!-- Quick Action & Delivery Platform Pills -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+          <a href="tel:+85251612730"
+             class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold backdrop-blur-sm transition">
+            <i class="fa-solid fa-phone text-brand-accent"></i> +852 5161 2730
+          </a>
 
-<!-- Cart / Order Sidebar -->
-<aside class="lg:col-span-1" aria-label="Your order">
+          <a href="tel:+85254407867"
+             class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 px-3.5 py-2 text-xs font-semibold backdrop-blur-sm transition">
+            <i class="fa-solid fa-phone text-brand-accent"></i> +852 5440 7867
+          </a>
 
-  <div class="rounded-2xl border border-gray-100 bg-white p-5 shadow-lg lg:sticky lg:top-28">
+          <a href="https://instagram.com/takatakgrill786"
+             target="_blank"
+             class="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 px-3.5 py-2 text-xs font-bold text-white shadow-md hover:opacity-90 transition">
+            <i class="fa-brands fa-instagram text-sm"></i> Instagram
+          </a>
 
-    <h2 class="mb-4 flex items-center justify-between border-b border-gray-100 pb-3 text-lg font-bold text-gray-900">
-      <span>
-        <i class="fa-solid fa-basket-shopping mr-2 text-brand"></i>
-        Your Order
-      </span>
+          <a href="https://utl.mykeeta.com/Yk6BmoMz"
+             target="_blank"
+             class="inline-flex items-center gap-1.5 rounded-xl bg-yellow-400 px-3.5 py-2 text-xs font-bold text-stone-950 shadow-md hover:bg-yellow-300 transition">
+            KeeTa
+          </a>
 
-      <span id="cartCountBadge"
-            class="rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-white">
-        0
-      </span>
-    </h2>
-
-    <div id="cartItems"
-         class="mb-4 max-h-72 space-y-3 overflow-y-auto pr-1">
-      <p class="py-6 text-center text-xs italic text-gray-400">
-        Your cart is empty. Select items to order!
-      </p>
+          <a href="https://www.foodpanda.hk/restaurant/o36s/taka-tak-grill-halal-food"
+             target="_blank"
+             class="inline-flex items-center gap-1.5 rounded-xl bg-pink-600 px-3.5 py-2 text-xs font-bold text-white shadow-md hover:bg-pink-500 transition">
+            Foodpanda
+          </a>
+        </div>
+      </div>
     </div>
+  </header>
 
-    <div class="mb-3 border-t border-gray-100 pt-3">
-      <label for="cutleryPreference"
-             class="mb-1.5 block text-xs font-semibold text-gray-700">
-        <i class="fa-solid fa-utensils mr-1"></i>
-        Cutlery request
+  <!-- Sticky Search & Category Bar -->
+  <div class="sticky top-0 z-30 border-b border-stone-200 bg-white/95 backdrop-blur-md shadow-sm">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-3 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+      <!-- Search Input -->
+      <label class="relative w-full lg:w-72 flex-shrink-0">
+        <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 text-stone-400">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search burgers, rolls, curries..."
+          class="w-full rounded-xl border border-stone-200 bg-stone-100 py-2 pl-10 pr-4 text-sm text-stone-800 placeholder-stone-400 focus:border-brand focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 transition">
       </label>
 
-      <select id="cutleryPreference"
-              class="w-full rounded-lg border border-gray-200 bg-gray-50 px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-brand">
-        <option value="No cutlery required">
-          No cutlery required ($0)
-        </option>
-
-        <option value="Need cutlery">
-          Need cutlery (+$1)
-        </option>
-      </select>
+      <!-- Horizontal Category Pills -->
+      <div id="categoryButtons"
+           class="no-scrollbar flex w-full items-center gap-2 overflow-x-auto py-0.5 text-xs font-bold">
+      </div>
     </div>
-
-    <div class="mb-4 space-y-2 border-t border-gray-100 pt-3">
-
-      <div class="flex justify-between text-sm text-gray-600">
-        <span>Original subtotal</span>
-        <span id="cartOriginalSubtotal">$0</span>
-      </div>
-
-      <div class="flex justify-between text-sm font-semibold text-green-700">
-        <span>10% discount</span>
-        <span id="cartDiscount">−$0</span>
-      </div>
-
-      <div class="flex justify-between text-sm text-gray-600">
-        <span>Discounted subtotal</span>
-        <span id="cartSubtotal">$0</span>
-      </div>
-
-      <div class="flex justify-between text-base font-extrabold text-gray-900">
-        <span>Total</span>
-        <span id="cartTotal" class="text-brand">$0</span>
-      </div>
-
-    </div>
-
-    <div class="mb-4 space-y-3">
-
-      <div>
-        <label for="customerName"
-               class="mb-1 block text-xs font-semibold text-gray-700">
-          Your name
-        </label>
-
-        <input id="customerName"
-               type="text"
-               autocomplete="name"
-               placeholder="Enter your name"
-               class="w-full rounded-lg border border-gray-200 bg-gray-50 px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-brand">
-      </div>
-
-      <div>
-        <label for="customerNotes"
-               class="mb-1 block text-xs font-semibold text-gray-700">
-          Pickup time / notes
-        </label>
-
-        <input id="customerNotes"
-               type="text"
-               placeholder="e.g., Pickup in 20 mins"
-               class="w-full rounded-lg border border-gray-200 bg-gray-50 px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-brand">
-      </div>
-
-    </div>
-
-    <button id="checkoutButton"
-            type="button"
-            class="flex w-full items-center justify-center gap-2 rounded-xl bg-green-600 px-4 py-3 text-sm font-bold text-white shadow-md transition hover:bg-green-700">
-      <i class="fa-brands fa-whatsapp text-lg"></i>
-      Order via WhatsApp
-    </button>
-
   </div>
 
-</aside>
+  <!-- Main Content Grid -->
+  <main class="mx-auto grid w-full max-w-7xl flex-grow grid-cols-1 gap-8 px-4 py-6 sm:px-6 lg:grid-cols-3 lg:px-8">
 
-</main>
+    <!-- Left 2 Columns: Promo & Menu -->
+    <section class="space-y-8 lg:col-span-2" aria-label="Restaurant menu">
 
-<!-- Item Customization Modal -->
-<div id="customizerModal"
-     class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 p-4"
-     role="dialog"
-     aria-modal="true"
-     aria-labelledby="modalItemName">
+      <!-- Sleek Compact Instagram Promo Banner -->
+      <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-brand-dark via-brand to-amber-600 p-5 text-white shadow-md">
+        <div class="relative z-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
+          <div>
+            <span class="inline-block rounded-md bg-black/25 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-200">
+              🔥 Daily Specials & Giveaways
+            </span>
+            <h2 class="mt-1.5 text-lg md:text-xl font-extrabold">
+              Follow @takatakgrill786 for Flash Deals
+            </h2>
+            <p class="mt-0.5 text-xs md:text-sm text-white/90">
+              Catch new menu drops, exclusive promo codes, and weekend giveaways.
+            </p>
+          </div>
 
-  <div class="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl">
-
-    <button id="closeModalButton"
-            type="button"
-            aria-label="Close customization"
-            class="absolute top-4 right-4 text-lg text-gray-400 hover:text-gray-700">
-      <i class="fa-solid fa-xmark"></i>
-    </button>
-
-    <h2 id="modalItemName"
-        class="mb-1 pr-8 text-lg font-extrabold text-gray-900">
-      Customize Item
-    </h2>
-
-    <p id="modalItemPrice"
-       class="mb-4 text-sm font-bold text-brand">
-    </p>
-
-    <!-- Spice Level -->
-    <div id="spiceGroup" class="mb-4 text-xs">
-
-      <span class="mb-2 block font-bold uppercase text-gray-800">
-        Choose Spice Level
-      </span>
-
-      <div class="flex flex-wrap gap-4">
-
-        <label class="flex items-center">
-          <input type="radio"
-                 name="modalSpice"
-                 value="Mild"
-                 class="mr-1.5">
-          Mild
-        </label>
-
-        <label class="flex items-center">
-          <input type="radio"
-                 name="modalSpice"
-                 value="Medium"
-                 class="mr-1.5">
-          Medium
-        </label>
-
-        <label class="flex items-center">
-          <input type="radio"
-                 name="modalSpice"
-                 value="Spicy"
-                 class="mr-1.5">
-          Spicy
-        </label>
-
+          <a href="https://instagram.com/takatakgrill786"
+             target="_blank"
+             class="flex-shrink-0 inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-xs font-extrabold text-brand shadow-md hover:bg-stone-100 transition">
+            <i class="fa-brands fa-instagram text-base text-pink-600"></i>
+            Follow Now
+          </a>
+        </div>
       </div>
 
-    </div>
+      <!-- Menu Container -->
+      <div id="menuContainer" class="space-y-10"></div>
 
-    <!-- Exclusions -->
-    <div id="exclusionsSection" class="mb-4 text-xs">
-
-      <span class="mb-2 block font-bold uppercase text-gray-800">
-        Exclusions
-      </span>
-
-      <div id="modalExclusions"
-           class="grid grid-cols-2 gap-2">
+      <div id="noResults"
+           class="hidden rounded-2xl border border-stone-200 bg-white p-10 text-center shadow-sm">
+        <i class="fa-solid fa-utensils text-3xl text-stone-300 mb-3"></i>
+        <p class="text-sm font-semibold text-stone-600">No menu items match your search.</p>
+        <p class="text-xs text-stone-400 mt-1">Try searching for "chicken", "pizza", or "roll".</p>
       </div>
 
-    </div>
+    </section>
 
-    <!-- Extras -->
-    <div id="extrasSection" class="mb-4 text-xs">
+    <!-- Right Column: Sticky Cart / Order Sidebar -->
+    <aside id="orderSidebar" class="lg:col-span-1 scroll-mt-24" aria-label="Your order">
+      <div class="rounded-2xl border border-stone-200 bg-white p-5 shadow-lg lg:sticky lg:top-20">
 
-      <span class="mb-2 block font-bold uppercase text-gray-800">
-        Extras
-      </span>
+        <h2 class="mb-4 flex items-center justify-between border-b border-stone-100 pb-3.5 text-lg font-extrabold text-stone-900">
+          <span class="flex items-center gap-2">
+            <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-red-50 text-brand">
+              <i class="fa-solid fa-basket-shopping"></i>
+            </span>
+            Your Order
+          </span>
 
-      <div id="modalExtras"
-           class="grid grid-cols-1 gap-2">
+          <span id="cartCountBadge"
+                class="rounded-full bg-brand px-2.5 py-0.5 text-xs font-extrabold text-white">
+            0
+          </span>
+        </h2>
+
+        <div id="cartItems"
+             class="mb-4 max-h-72 space-y-3 overflow-y-auto pr-1">
+          <div class="py-8 text-center">
+            <i class="fa-solid fa-burger text-2xl text-stone-200 mb-2"></i>
+            <p class="text-xs font-medium text-stone-400">
+              Your cart is empty. Add some delicious food!
+            </p>
+          </div>
+        </div>
+
+        <div class="mb-3 border-t border-stone-100 pt-3">
+          <label for="cutleryPreference"
+                 class="mb-1.5 block text-xs font-bold text-stone-700">
+            <i class="fa-solid fa-utensils mr-1 text-stone-400"></i>
+            Cutlery Request
+          </label>
+
+          <select id="cutleryPreference"
+                  class="w-full rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-medium focus:border-brand focus:bg-white focus:outline-none">
+            <option value="No cutlery required">No cutlery required ($0)</option>
+            <option value="Need cutlery">Need cutlery (+$1)</option>
+          </select>
+        </div>
+
+        <div class="mb-4 space-y-2 rounded-xl bg-stone-50 p-3.5 border border-stone-100">
+          <div class="flex justify-between text-xs text-stone-500">
+            <span>Original subtotal</span>
+            <span id="cartOriginalSubtotal">$0</span>
+          </div>
+
+          <div class="flex justify-between text-xs font-bold text-emerald-600">
+            <span>Direct order discount (10%)</span>
+            <span id="cartDiscount">−$0</span>
+          </div>
+
+          <div class="flex justify-between text-xs text-stone-600">
+            <span>Discounted subtotal</span>
+            <span id="cartSubtotal">$0</span>
+          </div>
+
+          <div class="flex justify-between border-t border-stone-200 pt-2 text-base font-extrabold text-stone-900">
+            <span>Total</span>
+            <span id="cartTotal" class="text-brand">$0</span>
+          </div>
+        </div>
+
+        <div class="mb-4 space-y-3">
+          <div>
+            <label for="customerName"
+                   class="mb-1 block text-xs font-bold text-stone-700">
+              Your Name
+            </label>
+            <input id="customerName"
+                   type="text"
+                   autocomplete="name"
+                   placeholder="Enter your name"
+                   class="w-full rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs focus:border-brand focus:bg-white focus:outline-none">
+          </div>
+
+          <div>
+            <label for="customerNotes"
+                   class="mb-1 block text-xs font-bold text-stone-700">
+              Pickup Time / Notes
+            </label>
+            <input id="customerNotes"
+                   type="text"
+                   placeholder="e.g., Pickup in 20 mins, extra napkins"
+                   class="w-full rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs focus:border-brand focus:bg-white focus:outline-none">
+          </div>
+        </div>
+
+        <button id="checkoutButton"
+                type="button"
+                class="flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3.5 text-sm font-extrabold text-white shadow-md transition hover:bg-emerald-700 active:scale-[0.99]">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          Order via WhatsApp
+        </button>
+
       </div>
+    </aside>
 
-    </div>
+  </main>
 
-    <!-- Buttons -->
-    <div class="mt-6 flex gap-3 border-t border-gray-100 pt-4">
+  <!-- Mobile Floating Cart Bar -->
+  <div id="mobileCartBar"
+       class="fixed inset-x-4 bottom-4 z-40 hidden lg:hidden">
+    <a href="#orderSidebar"
+       class="flex items-center justify-between rounded-2xl bg-stone-900 px-4 py-3.5 text-white shadow-2xl border border-white/10">
+      <div class="flex items-center gap-3">
+        <span id="mobileCartCount"
+              class="flex h-7 w-7 items-center justify-center rounded-full bg-brand text-xs font-extrabold">
+          0
+        </span>
+        <div>
+          <p class="text-xs font-bold text-stone-300">View Your Order</p>
+          <p id="mobileCartTotal" class="text-sm font-extrabold text-white">$0</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3 py-1.5 text-xs font-bold">
+        Checkout <i class="fa-solid fa-arrow-right"></i>
+      </span>
+    </a>
+  </div>
 
-      <button id="cancelModalButton"
+  <!-- Item Customization Modal -->
+  <div id="customizerModal"
+       class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-xs p-4"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="modalItemName">
+
+    <div class="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl">
+
+      <button id="closeModalButton"
               type="button"
-              class="w-1/2 rounded-xl bg-gray-100 py-2.5 font-bold text-gray-700 hover:bg-gray-200">
-        Cancel
+              aria-label="Close customization"
+              class="absolute top-4 right-4 flex h-8 w-8 items-center justify-center rounded-full bg-stone-100 text-stone-500 hover:bg-stone-200 hover:text-stone-800">
+        <i class="fa-solid fa-xmark"></i>
       </button>
 
-      <button id="confirmAddButton"
-              type="button"
-              class="w-1/2 rounded-xl bg-brand py-2.5 font-bold text-white hover:bg-brand-dark">
-        Add to Order
-      </button>
+      <h2 id="modalItemName"
+          class="mb-1 pr-8 text-xl font-extrabold text-stone-900">
+        Customize Item
+      </h2>
+
+      <p id="modalItemPrice"
+         class="mb-5 text-sm font-bold text-brand">
+      </p>
+
+      <!-- Interactive Spice Level Pills -->
+      <div id="spiceGroup" class="mb-5 text-xs">
+        <span class="mb-2 block font-extrabold uppercase tracking-wider text-stone-700">
+          Choose Spice Level
+        </span>
+
+        <div class="grid grid-cols-3 gap-2">
+          <label class="cursor-pointer">
+            <input type="radio" name="modalSpice" value="Mild" class="peer sr-only" checked>
+            <div class="rounded-xl border border-stone-200 py-2.5 text-center font-bold text-stone-600 transition peer-checked:border-emerald-600 peer-checked:bg-emerald-50 peer-checked:text-emerald-700">
+              🌿 Mild
+            </div>
+          </label>
+
+          <label class="cursor-pointer">
+            <input type="radio" name="modalSpice" value="Medium" class="peer sr-only">
+            <div class="rounded-xl border border-stone-200 py-2.5 text-center font-bold text-stone-600 transition peer-checked:border-amber-500 peer-checked:bg-amber-50 peer-checked:text-amber-700">
+              🌶️ Medium
+            </div>
+          </label>
+
+          <label class="cursor-pointer">
+            <input type="radio" name="modalSpice" value="Spicy" class="peer sr-only">
+            <div class="rounded-xl border border-stone-200 py-2.5 text-center font-bold text-stone-600 transition peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:text-red-700">
+              🔥 Spicy
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Exclusions -->
+      <div id="exclusionsSection" class="mb-5 text-xs">
+        <span class="mb-2 block font-extrabold uppercase tracking-wider text-stone-700">
+          Remove Ingredients
+        </span>
+        <div id="modalExclusions" class="grid grid-cols-2 gap-2"></div>
+      </div>
+
+      <!-- Extras -->
+      <div id="extrasSection" class="mb-5 text-xs">
+        <span class="mb-2 block font-extrabold uppercase tracking-wider text-stone-700">
+          Add Extras
+        </span>
+        <div id="modalExtras" class="grid grid-cols-1 gap-2"></div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="mt-6 flex gap-3 border-t border-stone-100 pt-4">
+        <button id="cancelModalButton"
+                type="button"
+                class="w-1/3 rounded-xl bg-stone-100 py-3 text-xs font-bold text-stone-700 hover:bg-stone-200">
+          Cancel
+        </button>
+
+        <button id="confirmAddButton"
+                type="button"
+                class="w-2/3 rounded-xl bg-brand py-3 text-xs font-extrabold text-white shadow-md hover:bg-brand-dark">
+          Add to Order
+        </button>
+      </div>
 
     </div>
-
   </div>
 
-</div>
+  <!-- Footer -->
+  <footer class="mt-12 border-t border-stone-800 bg-stone-950 py-8 text-white">
+    <div class="mx-auto max-w-7xl space-y-2 px-4 text-center">
+      <h2 class="font-display text-xl font-bold uppercase tracking-wider text-brand-accent">
+        Taka Tak Grill
+      </h2>
+      <p class="text-xs text-stone-400">
+        WORKSHOP 11, 7/F BLOCK B, VERISTRONG INDUSTRIAL CENTRE, NO. 34-36 AU PUI WAN ST, NT
+      </p>
+      <p class="text-xs text-stone-400">
+        For direct orders call: +852 5161 2730 / +852 5440 7867
+      </p>
+      <p class="text-xs text-stone-400">
+        Instagram: @takatakgrill786
+      </p>
+      <p class="pt-2 text-[11px] text-stone-500">
+        © 2026 Taka Tak Grill. All rights reserved.
+      </p>
+    </div>
+  </footer>
 
- <footer class="mt-12 border-t border-gray-800 bg-gray-900 py-6 text-white">
-  <div class="mx-auto max-w-7xl space-y-2 px-4 text-center">
-    <h2 class="text-base font-bold uppercase tracking-wider text-brand-light">
-      Taka Tak Grill
-    </h2>
+  <script>
+    const WHATSAPP_NUMBER = '85251612730';
+    const DISCOUNT_RATE = 0.10;
 
-    <p class="text-xs text-gray-400">
-      WORKSHOP 11 7/F BLOCK B VERISTRONG INDUSTRIAL CENTRE NO. 34-36 AU PUI WAN ST NT
-    </p>
+    // Branded SVG placeholder so items without photos still look clean & intentional
+    const COMING_SOON_IMAGE =
+      "data:image/svg+xml;utf8," +
+      encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#292524"/>
+              <stop offset="100%" stop-color="#7f1d1d"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="260" fill="url(#g)"/>
+          <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#fbbf24" font-family="sans-serif" font-weight="bold" font-size="16" letter-spacing="2">TAKA TAK GRILL</text>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="#e7e5e4" font-family="sans-serif" font-size="12">Freshly Prepared • Photo Coming Soon</text>
+        </svg>
+      `);
 
-    <p class="text-xs text-gray-400">
-      For orders call +852 5161 2730 / +852 5440 7867
-    </p>
+    const categories = [
+      { id: 'meals', title: 'Meat Lovers', icon: 'fa-drumstick-bite' },
+      { id: 'curries', title: 'Curries with Rice', icon: 'fa-bowl-food' },
+      { id: 'salads', title: 'Salads', icon: 'fa-leaf' },
+      { id: 'rolls', title: 'Kebabs / Shawarma', icon: 'fa-burrito' },
+      { id: 'burgers', title: 'Burgers', icon: 'fa-burger' },
+      { id: 'pizzas', title: 'Pizzas', icon: 'fa-pizza-slice' },
+      { id: 'grill', title: 'Grill, BBQ & Pasta', icon: 'fa-fire' },
+      { id: 'sides', title: 'Side Orders', icon: 'fa-utensils' },
+      { id: 'milkshakes', title: 'Milkshakes', icon: 'fa-blender' },
+      { id: 'desserts', title: 'Desserts', icon: 'fa-ice-cream' },
+      { id: 'drinks', title: 'Drinks', icon: 'fa-mug-hot' }
+    ];
 
-    <p class="text-xs text-gray-400">
-      Instagram: @takatakgrill786
-    </p>
+    const menuItems = [
+      // Meat Lovers
+      { name: 'Lamb with Chips', price: 95, category: 'meals', custom: 'spice', image: 'rlwc.jpeg', badge: 'Popular' },
+      { name: 'Lamb with Rice', price: 85, category: 'meals', custom: 'spice', image: 'rlwr.jpeg' },
+      { name: 'Beef with Rice', price: 70, category: 'meals', custom: 'spice' },
+      { name: 'Beef with Chips', price: 80, category: 'meals', custom: 'spice' },
+      { name: 'Chicken Tikka with Rice', price: 70, category: 'meals', custom: 'spice' },
+      { name: 'Chicken Tikka with Chips', price: 80, category: 'meals', custom: 'spice' },
+      { name: 'Roast Chicken with Rice', price: 70, category: 'meals', custom: 'spice', image: 'rcwr.jpeg' },
+      { name: 'Roast Chicken with Chips', price: 80, category: 'meals', custom: 'spice', image: 'rcwc.jpeg' },
+      { name: 'Mix Beef & Chicken with Rice', price: 89, category: 'meals', custom: 'spice' },
+      { name: 'Mix Beef & Chicken with Chips', price: 99, category: 'meals', custom: 'spice' },
 
-    <p class="text-[10px] text-gray-500">
-      © 2026 Taka Tak Grill. All rights reserved.
-    </p>
-  </div>
-</footer>
-<script>
-
-const DISCOUNT_RATE = 0.10;
-
-const COMING_SOON_IMAGE =
-  "https://placehold.co/300x220/f3f4f6/991b1b?text=Image+Coming+Soon";
-
-const categories = [
-  { id: 'meals', title: 'Meat Lovers', icon: 'fa-drumstick-bite' },
-  { id: 'curries', title: 'Curries with Rice', icon: 'fa-bowl-food' },
-  { id: 'salads', title: 'Salads', icon: 'fa-leaf' },
-  { id: 'rolls', title: 'Kebabs / Shawarma', icon: 'fa-bowl-food' },
-  { id: 'burgers', title: 'Burgers', icon: 'fa-burger' },
-  { id: 'pizzas', title: 'Pizzas', icon: 'fa-pizza-slice' },
-  { id: 'grill', title: 'Grill, BBQ & Pasta', icon: 'fa-fire' },
-  { id: 'sides', title: 'Side Orders', icon: 'fa-utensils' },
-  { id: 'milkshakes', title: 'Milkshakes', icon: 'fa-mug-hot' },
-  { id: 'desserts', title: 'Desserts', icon: 'fa-ice-cream' },
-  { id: 'drinks', title: 'Drinks', icon: 'fa-mug-hot' }
-];
-
-const menuItems = [
-
-  // Meat Lovers
-  { name: 'Lamb with Chips', price: 95, category: 'meals', custom: 'spice', image: 'rlwc.jpeg' },
-  { name: 'Lamb with Rice', price: 85, category: 'meals', custom: 'spice', image: 'rlwr.jpeg' },
-  { name: 'Beef with Rice', price: 70, category: 'meals', custom: 'spice' },
-  { name: 'Beef with Chips', price: 80, category: 'meals', custom: 'spice' },
-  { name: 'Chicken Tikka with Rice', price: 70, category: 'meals', custom: 'spice' },
-  { name: 'Chicken Tikka with Chips', price: 80, category: 'meals', custom: 'spice' },
-  { name: 'Roast Chicken with Rice', price: 70, category: 'meals', custom: 'spice', image: 'rcwr.jpeg' },
-  { name: 'Roast Chicken with Chips', price: 80, category: 'meals', custom: 'spice', image: 'rcwc.jpeg' },
-  { name: 'Mix Beef & Chicken with Rice', price: 89, category: 'meals', custom: 'spice' },
-  { name: 'Mix Beef & Chicken with Chips', price: 99, category: 'meals', custom: 'spice' },
       // Curries with Rice
       { name: 'Chicken Kofta Curry with Rice', price: 65, category: 'curries', custom: 'spice' },
       { name: 'Mix Beef & Chicken Curry with Rice', price: 75, category: 'curries', custom: 'spice' },
@@ -466,7 +483,7 @@ const menuItems = [
       { name: 'Roast Chicken Curry with Rice', price: 65, category: 'curries', custom: 'spice' },
       { name: 'Roast Lamb Curry with Rice', price: 88, category: 'curries', custom: 'spice' },
 
-      // Salads 
+      // Salads
       { name: 'Lamb Salad', price: 85, category: 'salads', available: false },
       { name: 'Beef Salad', price: 79, category: 'salads' },
       { name: 'Chicken Tikka Salad', price: 69, category: 'salads' },
@@ -474,62 +491,13 @@ const menuItems = [
       { name: 'Halloumi Cheese Salad', price: 79, category: 'salads' },
 
       // Rolls and wraps
-      {
-        name: 'Lamb Roll',
-        price: 89,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Delicious wrap filled with seasoned lamb',
-        image: 'lsr.jpeg'
-      },
-      {
-        name: 'Zinger Roll',
-        price: 59,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Crispy zinger chicken wrap',
-        image: 'zk.jpeg'
-      },
-      {
-        name: 'Beef Roll',
-        price: 79,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Delicious wrap filled with beef',
-        image: 'bsr.jpeg'
-      },
-      {
-        name: 'Chicken Tikka Roll',
-        price: 70,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Filled with chicken tikka',
-        image: 'ctr.jpeg'
-      },
-      {
-        name: 'Chicken kebab Roll',
-        price: 75,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Seasoned chicken doner wrap',
-        image: 'ckr.jpeg'
-      },
-      {
-        name: 'Mixed Doner Roll',
-        price: 89,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Chicken and beef doner',
-        image: 'mdr bc.jpeg'
-      },
-      {
-        name: 'Halloumi Cheese Roll',
-        price: 60,
-        category: 'rolls',
-        custom: 'wrap',
-        description: 'Grilled halloumi wrap',
-        image: 'hcr.jpeg'
-      },
+      { name: 'Lamb Roll', price: 89, category: 'rolls', custom: 'wrap', description: 'Delicious wrap filled with seasoned lamb', image: 'lsr.jpeg', badge: 'Chef Special' },
+      { name: 'Zinger Roll', price: 59, category: 'rolls', custom: 'wrap', description: 'Crispy zinger chicken wrap', image: 'zk.jpeg', badge: 'Bestseller' },
+      { name: 'Beef Roll', price: 79, category: 'rolls', custom: 'wrap', description: 'Delicious wrap filled with beef', image: 'bsr.jpeg' },
+      { name: 'Chicken Tikka Roll', price: 70, category: 'rolls', custom: 'wrap', description: 'Filled with chicken tikka', image: 'ctr.jpeg' },
+      { name: 'Chicken kebab Roll', price: 75, category: 'rolls', custom: 'wrap', description: 'Seasoned chicken doner wrap', image: 'ckr.jpeg' },
+      { name: 'Mixed Doner Roll', price: 89, category: 'rolls', custom: 'wrap', description: 'Chicken and beef doner', image: 'mdr bc.jpeg' },
+      { name: 'Halloumi Cheese Roll', price: 60, category: 'rolls', custom: 'wrap', description: 'Grilled halloumi wrap', image: 'hcr.jpeg' },
 
       // Burgers
       {
@@ -546,15 +514,15 @@ const menuItems = [
         category: 'burgers',
         custom: 'burger',
         description: 'Spicy volcano beef burger',
+        badge: 'Spicy 🔥',
         image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSPYII-NnKSj4EKe9Gjo24hI_VCe-IDW-pm4QCiUIBdQ&s=10'
       },
-     
 
-      // Pizzas from Keeta
+      // Pizzas
       { name: 'Chicken Tikka Pizza', price: 155, category: 'pizzas', image: 'ctp12.jpeg' },
       { name: 'Crown Burst Cheesy Pizza', price: 195, category: 'pizzas' },
       { name: 'Garlic Chicken Pizza', price: 149, category: 'pizzas' },
-      { name: 'Mixed Meat Special Pizza', price: 179, category: 'pizzas', image: 'mmsp.jpeg' },
+      { name: 'Mixed Meat Special Pizza', price: 179, category: 'pizzas', image: 'mmsp.jpeg', badge: 'Loaded' },
       { name: 'Pepperoni Pizza', price: 189, category: 'pizzas', image: 'pp.jpeg' },
       { name: 'Vegetarian Pizza', price: 129, category: 'pizzas' },
       { name: 'Margherita Pizza', price: 109, category: 'pizzas' },
@@ -566,7 +534,8 @@ const menuItems = [
         category: 'grill',
         custom: 'grill',
         description: 'Assorted charcoal-grilled chicken skewers',
-        image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=150&q=80'
+        badge: 'Grill Favorite',
+        image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80'
       },
       { name: 'Penne with Chicken Kofta', price: 89, category: 'grill' },
       { name: 'Roasted Beef Penne in Tomato Sauce', price: 99, category: 'grill' },
@@ -574,9 +543,9 @@ const menuItems = [
       { name: 'Chicken Tikka Penne with Tomato Sauce', price: 89, category: 'grill' },
 
       // Side orders
-      { name: 'French Fries / Chips', price: 32, category: 'sides', description: 'Crispy golden fries', image: 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=150&q=80' },
-      { name: 'Crispy Samosa (2 pcs)', price: 25, category: 'sides', description: 'Savory fried pastry with spiced filling', image: 'https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=150&q=80' },
-      { name: 'Chicken Gola Kebab (4 pcs)', price: 40, category: 'sides', custom: 'kebab', image: 'csk.png.png'},
+      { name: 'French Fries / Chips', price: 32, category: 'sides', description: 'Crispy golden fries', image: 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80' },
+      { name: 'Crispy Samosa (2 pcs)', price: 25, category: 'sides', description: 'Savory fried pastry with spiced filling', image: 'https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=600&q=80' },
+      { name: 'Chicken Gola Kebab (4 pcs)', price: 40, category: 'sides', custom: 'kebab', image: 'csk.png.png' },
       { name: 'Chicken Shami Kebab (4 pcs)', price: 35, category: 'sides', custom: 'kebab', image: 'CGK.png' },
       { name: 'Chicken Seekh Kebab (4 pcs)', price: 40, category: 'sides', custom: 'kebab', image: 'Seekhkabab.png' },
       { name: 'Chicken Chapli Kebab (4 pcs)', price: 50, category: 'sides', custom: 'kebab', image: 'cck.jpeg' },
@@ -608,7 +577,7 @@ const menuItems = [
       { name: 'Classic Vanilla Ice Cream', price: 58, category: 'desserts', image: 'cvic.jpeg' },
       { name: 'Kulfi Ice Cream', price: 55, category: 'desserts', image: 'tkic.jpeg' },
       { name: 'Pistachio Ice Cream', price: 58, category: 'desserts', image: 'pic.jpeg' },
-      { name: 'Baklava(2pcs)', price: 45, category: 'desserts', image: 'baklava.jpg' },
+      { name: 'Baklava (2 pcs)', price: 45, category: 'desserts', image: 'baklava.jpg' },
 
       // Drinks
       { name: 'Pure Water', price: 10, category: 'drinks' },
@@ -642,9 +611,9 @@ const menuItems = [
 
     function renderCategoryButtons() {
       const buttons = [
-        '<button type="button" data-category="all" class="cat-btn whitespace-nowrap rounded-lg bg-brand px-3 py-1.5 text-white">All Items</button>',
+        '<button type="button" data-category="all" class="cat-btn whitespace-nowrap rounded-full bg-brand px-4 py-1.5 text-white shadow-xs transition">All Items</button>',
         ...categories.map(category => `
-          <button type="button" data-category="${category.id}" class="cat-btn whitespace-nowrap rounded-lg bg-gray-100 px-3 py-1.5 text-gray-600">
+          <button type="button" data-category="${category.id}" class="cat-btn whitespace-nowrap rounded-full bg-stone-100 px-4 py-1.5 text-stone-600 hover:bg-stone-200 transition">
             ${escapeHTML(category.title)}
           </button>
         `)
@@ -665,9 +634,14 @@ const menuItems = [
 
         return `
           <section class="menu-category space-y-4" data-category="${category.id}">
-            <h2 class="mb-4 border-b-2 border-brand pb-2 text-lg font-bold text-gray-900">
-              <i class="fa-solid ${category.icon} mr-2 text-brand"></i>${escapeHTML(category.title)}
-            </h2>
+            <div class="flex items-center gap-2.5 border-b-2 border-stone-200 pb-2.5">
+              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-brand text-white text-sm">
+                <i class="fa-solid ${category.icon}"></i>
+              </span>
+              <h2 class="font-display text-2xl font-bold uppercase tracking-wide text-stone-900">
+                ${escapeHTML(category.title)}
+              </h2>
+            </div>
             <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
               ${items.map(renderMenuItem).join('')}
             </div>
@@ -677,8 +651,9 @@ const menuItems = [
     }
 
     function renderMenuItem(item) {
+      const hasRealImage = Boolean(item.image);
       const image = item.image || COMING_SOON_IMAGE;
-      const description = item.description || 'Freshly prepared at Taka Tak Grill';
+      const description = item.description || 'Freshly prepared to order at Taka Tak Grill';
       const unavailable = item.available === false;
       const priceIsTbc = item.price === null || item.price === undefined;
       const buttonDisabled = unavailable || priceIsTbc;
@@ -686,46 +661,63 @@ const menuItems = [
       const priceHTML = priceIsTbc
         ? '<span class="font-extrabold text-brand">Price TBC</span>'
         : `
-            <div class="flex flex-wrap items-center gap-2">
-              <span style="text-decoration: line-through !important; color: #9ca3af;">
-                ${money(item.price)}
-              </span>
-              <span class="font-extrabold text-brand">
+            <div class="flex items-baseline gap-2">
+              <span class="text-base font-extrabold text-brand">
                 ${money(finalPrice(item.price))}
               </span>
-              <span class="text-[10px] font-bold text-green-700">10% OFF</span>
+              <span class="text-xs line-through text-stone-400">
+                ${money(item.price)}
+              </span>
             </div>
           `;
 
+      const badgeHTML = item.badge
+        ? `<span class="absolute top-2.5 left-2.5 rounded-full bg-stone-950/85 backdrop-blur-xs px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-amber-300 shadow">
+             ${escapeHTML(item.badge)}
+           </span>`
+        : '';
+
       return `
-        <article class="menu-item flex flex-col justify-between rounded-xl border border-gray-100 bg-white p-4 shadow-sm"
+        <article class="menu-item group flex flex-col justify-between overflow-hidden rounded-2xl border border-stone-200/80 bg-white shadow-xs transition duration-200 hover:-translate-y-0.5 hover:shadow-md"
                  data-name="${escapeHTML(item.name.toLowerCase())}"
                  data-description="${escapeHTML(description.toLowerCase())}">
-          <div class="mb-2 flex gap-3">
-            <img
-              src="${escapeHTML(image)}"
-              alt="${escapeHTML(item.name)}"
-              loading="lazy"
-              class="h-16 w-16 flex-shrink-0 rounded-lg border border-gray-100 bg-gray-100 object-cover"
-            >
-            <div>
-              <h3 class="item-name text-sm font-bold text-gray-900">${escapeHTML(item.name)}</h3>
-              <p class="mt-1 text-xs text-gray-500">${escapeHTML(description)}</p>
+          <div>
+            <!-- Larger Top Food Showcase Image -->
+            <div class="relative h-36 w-full overflow-hidden bg-stone-200">
+              <img
+                src="${escapeHTML(image)}"
+                alt="${escapeHTML(item.name)}"
+                loading="lazy"
+                class="h-full w-full object-cover transition duration-300 ${hasRealImage ? 'group-hover:scale-105' : ''}"
+              >
+              ${badgeHTML}
+              ${!priceIsTbc ? '<span class="absolute top-2.5 right-2.5 rounded-md bg-emerald-600 px-2 py-0.5 text-[10px] font-extrabold text-white shadow">10% OFF</span>' : ''}
+            </div>
+
+            <div class="p-4 pb-2">
+              <h3 class="item-name text-base font-extrabold text-stone-900 group-hover:text-brand transition">
+                ${escapeHTML(item.name)}
+              </h3>
+              <p class="mt-1 text-xs leading-relaxed text-stone-500">
+                ${escapeHTML(description)}
+              </p>
             </div>
           </div>
 
-          <div class="mt-2 flex items-center justify-between border-t border-gray-50 pt-2">
+          <div class="mt-2 flex items-center justify-between border-t border-stone-100 px-4 py-3 bg-stone-50/50">
             ${priceHTML}
             <button
               type="button"
               data-add-item="${item.index}"
               ${buttonDisabled ? 'disabled' : ''}
-              class="flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-white transition ${
-                buttonDisabled ? 'cursor-not-allowed bg-gray-400' : 'bg-gray-900 hover:bg-brand'
+              class="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white shadow-xs transition ${
+                buttonDisabled
+                  ? 'cursor-not-allowed bg-stone-400'
+                  : 'bg-stone-900 hover:bg-brand active:scale-95'
               }"
             >
-              <i class="fa-solid ${buttonDisabled ? 'fa-ban' : 'fa-plus'}"></i>
-              <span>${unavailable ? 'Unavailable' : priceIsTbc ? 'Price to be confirmed' : item.custom ? 'Customize & Add' : 'Add to Order'}</span>
+              <i class="fa-solid ${buttonDisabled ? 'fa-ban' : item.custom ? 'fa-sliders' : 'fa-plus'}"></i>
+              <span>${unavailable ? 'Unavailable' : priceIsTbc ? 'TBC' : item.custom ? 'Customize' : 'Add'}</span>
             </button>
           </div>
         </article>
@@ -780,9 +772,9 @@ const menuItems = [
 
       document.getElementById('modalItemName').textContent = currentItem.name;
       document.getElementById('modalItemPrice').innerHTML =
-        `<span style="text-decoration: line-through !important; color: #9ca3af;">${money(currentItem.price)}</span>
-         <span class="ml-2 font-extrabold text-brand">${money(finalPrice(currentItem.price))}</span>
-         <span class="ml-1 text-xs font-semibold text-green-700">10% OFF</span>`;
+        `<span class="font-extrabold text-brand text-base">${money(finalPrice(currentItem.price))}</span>
+         <span class="ml-1.5 text-xs line-through text-stone-400">${money(currentItem.price)}</span>
+         <span class="ml-1.5 rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">10% OFF</span>`;
 
       document.getElementById('spiceGroup').classList.toggle('hidden', !options.spice);
       document.getElementById('exclusionsSection').classList.toggle('hidden', options.exclusions.length === 0);
@@ -793,26 +785,29 @@ const menuItems = [
       });
 
       document.getElementById('modalExclusions').innerHTML = options.exclusions.map(option => `
-        <label class="flex items-center">
-          <input type="checkbox" class="modal-exclusion mr-1.5" value="${escapeHTML(option)}">
-          No ${escapeHTML(option)}
+        <label class="flex items-center rounded-xl border border-stone-200 p-2.5 cursor-pointer hover:bg-stone-50">
+          <input type="checkbox" class="modal-exclusion mr-2 accent-brand" value="${escapeHTML(option)}">
+          <span class="font-medium text-stone-700">No ${escapeHTML(option)}</span>
         </label>
       `).join('');
 
       document.getElementById('modalExtras').innerHTML = options.extras.map(option => {
         const priceText = option.price === null
           ? '(price to confirm)'
-          : `(<span style="text-decoration: line-through !important; color: #9ca3af;">${money(option.price)}</span> ${money(finalPrice(option.price))})`;
+          : `<span class="font-bold text-brand">+money(finalPrice(option.price))</span><spanclass="line-throughtext-stone-400">{money(option.price)}</span>`;
 
         return `
-          <label class="flex items-center">
-            <input
-              type="checkbox"
-              class="modal-extra mr-1.5"
-              value="${escapeHTML(option.name)}"
-              data-price="${option.price === null ? '' : option.price}"
-            >
-            ${escapeHTML(option.name)} ${priceText}
+          <label class="flex items-center justify-between rounded-xl border border-stone-200 p-2.5 cursor-pointer hover:bg-stone-50">
+            <span class="flex items-center font-medium text-stone-700">
+              <input
+                type="checkbox"
+                class="modal-extra mr-2 accent-brand"
+                value="${escapeHTML(option.name)}"
+                data-price="${option.price === null ? '' : option.price}"
+              >
+              ${escapeHTML(option.name)}
+            </span>
+            <span>${priceText}</span>
           </label>
         `;
       }).join('');
@@ -847,7 +842,7 @@ const menuItems = [
       }
 
       const itemName = details.length
-        ? `${item.name} (${details.join(' | ')})`
+        ? `item.name({details.join(' | ')})`
         : item.name;
 
       const originalUnitPrice =
@@ -857,7 +852,7 @@ const menuItems = [
         finalPrice(item.price) +
         pricedExtras.reduce((sum, extra) => sum + finalPrice(extra.price), 0);
 
-      const cartKey = `${item.name}|${details.join('|')}|${discountedUnitPrice}`;
+      const cartKey = `item.name|{details.join('|')}|${discountedUnitPrice}`;
       const existing = cart.find(cartItem => cartItem.key === cartKey);
 
       if (existing) {
@@ -895,214 +890,202 @@ const menuItems = [
         (total, item) => total + item.unitPrice * item.qty,
         0
       );
-      const discount = originalSubtotal - discountedSubtotal;
-      const cutlery = document.getElementById('cutleryPreference').value;
-      const cutleryFee = cutlery === 'Need cutlery' ? 1 : 0;
+      const discountAmount = originalSubtotal - discountedSubtotal;
+
+      const cutlerySelect = document.getElementById('cutleryPreference');
+      const cutleryFee = cutlerySelect.value === 'Need cutlery' ? 1 : 0;
+      const grandTotal = discountedSubtotal + cutleryFee;
 
       document.getElementById('cartCountBadge').textContent = itemCount;
       document.getElementById('cartOriginalSubtotal').textContent = money(originalSubtotal);
-      document.getElementById('cartDiscount').textContent = '−' + money(discount);
+      document.getElementById('cartDiscount').textContent = `−${money(discountAmount)}`;
       document.getElementById('cartSubtotal').textContent = money(discountedSubtotal);
-      document.getElementById('cartTotal').textContent = money(discountedSubtotal + cutleryFee);
+      document.getElementById('cartTotal').textContent = money(grandTotal);
 
-      const cartItems = document.getElementById('cartItems');
+      // Update mobile floating bar
+      const mobileBar = document.getElementById('mobileCartBar');
+      if (itemCount > 0) {
+        mobileBar.classList.remove('hidden');
+        document.getElementById('mobileCartCount').textContent = itemCount;
+        document.getElementById('mobileCartTotal').textContent = money(grandTotal);
+      } else {
+        mobileBar.classList.add('hidden');
+      }
+
+      const cartItemsContainer = document.getElementById('cartItems');
 
       if (!cart.length) {
-        cartItems.innerHTML =
-          '<p class="py-6 text-center text-xs italic text-gray-400">Your cart is empty. Select items to order!</p>';
+        cartItemsContainer.innerHTML = `
+          <div class="py-8 text-center">
+            <i class="fa-solid fa-burger text-2xl text-stone-200 mb-2"></i>
+            <p class="text-xs font-medium text-stone-400">
+              Your cart is empty. Add some delicious food!
+            </p>
+          </div>
+        `;
         return;
       }
 
-      cartItems.innerHTML = cart.map((item, index) => {
-        const extraNote = item.unpricedExtras.length
-          ? `<p class="mt-1 text-amber-700">Price to confirm: ${escapeHTML(item.unpricedExtras.join(', '))}</p>`
-          : '';
-
-        return `
-          <div class="flex items-center justify-between rounded-lg border border-gray-100 bg-gray-50 p-2.5 text-xs">
-            <div class="min-w-0 flex-1 pr-2">
-              <p class="break-words font-bold text-gray-900">${escapeHTML(item.name)}</p>
-              <p class="mt-1 text-gray-500">
-                <span style="text-decoration: line-through !important; color: #9ca3af; margin-right: 4px;">${money(item.originalUnitPrice)}</span>
-                <span class="font-semibold text-green-700">${money(item.unitPrice)} each</span>
-                × ${item.qty} = <b>${money(item.unitPrice * item.qty)}</b>
-              </p>
-              ${extraNote}
-            </div>
-            <div class="flex items-center gap-1.5">
-              <button type="button" data-cart-index="${index}" data-change="-1" aria-label="Remove one" class="h-6 w-6 rounded bg-gray-200 font-bold">−</button>
-              <span class="w-4 text-center font-bold">${item.qty}</span>
-              <button type="button" data-cart-index="${index}" data-change="1" aria-label="Add one" class="h-6 w-6 rounded bg-gray-200 font-bold">+</button>
-            </div>
+      cartItemsContainer.innerHTML = cart.map((item, idx) => `
+        <div class="flex items-start justify-between gap-2 rounded-xl border border-stone-100 bg-stone-50 p-2.5 text-xs">
+          <div class="flex-1">
+            <p class="font-bold text-stone-800">${escapeHTML(item.name)}</p>
+            <p class="mt-0.5 font-semibold text-brand">${money(item.unitPrice * item.qty)}</p>
           </div>
-        `;
-      }).join('');
+
+          <div class="flex items-center gap-1.5">
+            <button type="button" data-qty-index="${idx}" data-qty-change="-1"
+                    class="flex h-6 w-6 items-center justify-center rounded-lg bg-white border border-stone-200 font-bold text-stone-700 hover:bg-stone-100">
+              −
+            </button>
+            <span class="w-4 text-center font-extrabold text-stone-900">${item.qty}</span>
+            <button type="button" data-qty-index="${idx}" data-qty-change="1"
+                    class="flex h-6 w-6 items-center justify-center rounded-lg bg-white border border-stone-200 font-bold text-stone-700 hover:bg-stone-100">
+              +
+            </button>
+          </div>
+        </div>
+      `).join('');
     }
 
-    function applyFilters() {
+    function filterMenu() {
       const query = document.getElementById('searchInput').value.trim().toLowerCase();
-      let visibleItems = 0;
+      let visibleCount = 0;
 
       document.querySelectorAll('.menu-category').forEach(section => {
-        const categoryMatches =
-          selectedCategory === 'all' || section.dataset.category === selectedCategory;
-        let sectionHasMatches = false;
+        const catId = section.dataset.category;
+        const categoryMatches = selectedCategory === 'all' || selectedCategory === catId;
+        let sectionHasVisibleItems = false;
 
-        section.querySelectorAll('.menu-item').forEach(item => {
-          const content = `${item.dataset.name} ${item.dataset.description}`;
-          const shouldShow = categoryMatches && content.includes(query);
+        section.querySelectorAll('.menu-item').forEach(card => {
+          const name = card.dataset.name || '';
+          const desc = card.dataset.description || '';
+          const textMatches = !query || name.includes(query) || desc.includes(query);
 
-          item.classList.toggle('hidden', !shouldShow);
-
-          if (shouldShow) {
-            sectionHasMatches = true;
-            visibleItems += 1;
+          if (categoryMatches && textMatches) {
+            card.classList.remove('hidden');
+            sectionHasVisibleItems = true;
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
           }
         });
 
-        section.classList.toggle('hidden', !sectionHasMatches);
+        section.classList.toggle('hidden', !sectionHasVisibleItems);
       });
 
-      document.getElementById('noResults').classList.toggle('hidden', visibleItems > 0);
+      document.getElementById('noResults').classList.toggle('hidden', visibleCount > 0);
     }
 
-    function checkoutWhatsApp() {
+    function sendWhatsAppOrder() {
       if (!cart.length) {
-        alert('Please add items to your cart before ordering.');
+        alert('Please add at least one item to your order first.');
         return;
       }
 
-      const customerName = document.getElementById('customerName').value.trim();
+      const name = document.getElementById('customerName').value.trim();
       const notes = document.getElementById('customerNotes').value.trim();
       const cutlery = document.getElementById('cutleryPreference').value;
-
-      const originalSubtotal = cart.reduce(
-        (total, item) => total + item.originalUnitPrice * item.qty,
-        0
-      );
-      const discountedSubtotal = cart.reduce(
-        (total, item) => total + item.unitPrice * item.qty,
-        0
-      );
-      const discount = originalSubtotal - discountedSubtotal;
       const cutleryFee = cutlery === 'Need cutlery' ? 1 : 0;
+
+      const originalSubtotal = cart.reduce((sum, item) => sum + item.originalUnitPrice * item.qty, 0);
+      const discountedSubtotal = cart.reduce((sum, item) => sum + item.unitPrice * item.qty, 0);
       const total = discountedSubtotal + cutleryFee;
 
-      let message = 'Hello Taka Tak Grill! I would like to place a pickup order:\\n\\n';
+      const lines = [
+        '*NEW ORDER - TAKA TAK GRILL*',
+        '--------------------------------',
+        ...cart.map(item => `• ${item.qty}x ${item.name} — ${money(item.unitPrice * item.qty)}`),
+        '--------------------------------',
+        `Cutlery: cutlery{cutleryFee ? ' (+$1)' : ''}`,
+        `Original Subtotal: ${money(originalSubtotal)}`,
+        `10% Direct Discount: -${money(originalSubtotal - discountedSubtotal)}`,
+        `*TOTAL TO PAY: ${money(total)}*`
+      ];
 
-      if (customerName) message += `Customer: ${customerName}\\n`;
-      if (notes) message += `Pickup time / notes: ${notes}\\n`;
+      if (name) lines.push(`\n*Name:* ${name}`);
+      if (notes) lines.push(`*Pickup / Notes:* ${notes}`);
 
-      message += `Cutlery: ${cutlery}\\n------------------\\n`;
+      const url = `https://wa.me/WHATSAPPNUMBER?text={encodeURIComponent(lines.join('\n'))}`;
+      window.open(url, '_blank');
+    }
 
-      cart.forEach(item => {
-        message += `• ${item.name} × ${item.qty} — ${money(item.unitPrice * item.qty)}\\n`;
+    // Event Listeners
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCategoryButtons();
+      renderMenu();
+      updateCart();
 
-        if (item.unpricedExtras.length) {
-          message += `  Please confirm price for: ${item.unpricedExtras.join(', ')}\\n`;
+      document.getElementById('categoryButtons').addEventListener('click', e => {
+        const btn = e.target.closest('.cat-btn');
+        if (!btn) return;
+
+        selectedCategory = btn.dataset.category;
+        document.querySelectorAll('.cat-btn').forEach(b => {
+          const active = b.dataset.category === selectedCategory;
+          b.className = active
+            ? 'cat-btn whitespace-nowrap rounded-full bg-brand px-4 py-1.5 text-white shadow-xs transition'
+            : 'cat-btn whitespace-nowrap rounded-full bg-stone-100 px-4 py-1.5 text-stone-600 hover:bg-stone-200 transition';
+        });
+
+        filterMenu();
+      });
+
+      document.getElementById('searchInput').addEventListener('input', filterMenu);
+
+      document.getElementById('menuContainer').addEventListener('click', e => {
+        const btn = e.target.closest('[data-add-item]');
+        if (!btn || btn.disabled) return;
+
+        const index = Number(btn.dataset.addItem);
+        const item = menuItems[index];
+        if (!item) return;
+
+        if (item.custom) {
+          openCustomizer(index);
+        } else {
+          addToCart(item);
         }
       });
 
-      message +=
-        `------------------\\n` +
-        `Original subtotal: ${money(originalSubtotal)}\\n` +
-        `10% discount: -${money(discount)}\\n` +
-        `Discounted subtotal: ${money(discountedSubtotal)}\\n` +
-        `Cutlery: ${money(cutleryFee)}\\n` +
-        `Total (before unpriced extras): ${money(total)}\\n\\n` +
-        `Please confirm my pickup order!`;
+      document.getElementById('confirmAddButton').addEventListener('click', () => {
+        if (!currentItem) return;
 
-      const url = `https://wa.me/85254407867?text=${encodeURIComponent(message)}`;
-      window.open(url, '_blank', 'noopener,noreferrer');
-    }
+        const options = customizationOptions(currentItem);
+        const spiceEl = document.querySelector('input[name="modalSpice"]:checked');
+        const spice = options.spice && spiceEl ? spiceEl.value : null;
 
-    document.getElementById('menuContainer').addEventListener('click', event => {
-      const button = event.target.closest('[data-add-item]');
-      if (!button || button.disabled) return;
+        const exclusions = Array.from(document.querySelectorAll('.modal-exclusion:checked'))
+          .map(el => el.value);
 
-      const index = Number(button.dataset.addItem);
-      const item = menuItems[index];
-      if (!item || item.available === false || item.price == null) return;
+        const extras = Array.from(document.querySelectorAll('.modal-extra:checked'))
+          .map(el => ({
+            name: el.value,
+            price: el.dataset.price === '' ? null : Number(el.dataset.price)
+          }));
 
-      if (item.custom) {
-        openCustomizer(index);
-      } else {
-        addToCart(item);
-      }
-    });
-
-    document.getElementById('cartItems').addEventListener('click', event => {
-      const button = event.target.closest('[data-cart-index]');
-      if (!button) return;
-
-      changeQuantity(
-        Number(button.dataset.cartIndex),
-        Number(button.dataset.change)
-      );
-    });
-
-    document.getElementById('categoryButtons').addEventListener('click', event => {
-      const button = event.target.closest('[data-category]');
-      if (!button) return;
-
-      selectedCategory = button.dataset.category;
-
-      document.querySelectorAll('.cat-btn').forEach(categoryButton => {
-        categoryButton.classList.remove('bg-brand', 'text-white');
-        categoryButton.classList.add('bg-gray-100', 'text-gray-600');
+        addToCart(currentItem, { spice, exclusions }, extras);
+        closeCustomizer();
       });
 
-      button.classList.remove('bg-gray-100', 'text-gray-600');
-      button.classList.add('bg-brand', 'text-white');
+      document.getElementById('closeModalButton').addEventListener('click', closeCustomizer);
+      document.getElementById('cancelModalButton').addEventListener('click', closeCustomizer);
 
-      applyFilters();
+      document.getElementById('customizerModal').addEventListener('click', e => {
+        if (e.target.id === 'customizerModal') closeCustomizer();
+      });
+
+      document.getElementById('cartItems').addEventListener('click', e => {
+        const btn = e.target.closest('[data-qty-index]');
+        if (!btn) return;
+        changeQuantity(Number(btn.dataset.qtyIndex), Number(btn.dataset.qtyChange));
+      });
+
+      document.getElementById('cutleryPreference').addEventListener('change', updateCart);
+      document.getElementById('checkoutButton').addEventListener('click', sendWhatsAppOrder);
     });
-
-    document.getElementById('searchInput').addEventListener('input', applyFilters);
-    document.getElementById('cutleryPreference').addEventListener('change', updateCart);
-    document.getElementById('checkoutButton').addEventListener('click', checkoutWhatsApp);
-    document.getElementById('closeModalButton').addEventListener('click', closeCustomizer);
-    document.getElementById('cancelModalButton').addEventListener('click', closeCustomizer);
-
-    document.getElementById('confirmAddButton').addEventListener('click', () => {
-      if (!currentItem) return;
-
-      const options = customizationOptions(currentItem);
-      const spice = options.spice
-        ? document.querySelector('input[name="modalSpice"]:checked')?.value || 'Mild'
-        : null;
-
-      const exclusions = [...document.querySelectorAll('.modal-exclusion:checked')]
-        .map(input => input.value);
-
-      const extras = [...document.querySelectorAll('.modal-extra:checked')]
-        .map(input => ({
-          name: input.value,
-          price: input.dataset.price === '' ? null : Number(input.dataset.price)
-        }));
-
-      addToCart(currentItem, { spice, exclusions }, extras);
-      closeCustomizer();	
-    });
-
-    document.getElementById('customizerModal').addEventListener('click', event => {
-      if (event.target.id === 'customizerModal') closeCustomizer();
-    });
-
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') closeCustomizer();
-    });
-
-    renderCategoryButtons();
-    renderMenu();
-    updateCart();
-    applyFilters();
   </script>
-<a href="https://wa.me/85254407867"
-   target="_blank"
-   class="fixed bottom-5 right-5 z-50 bg-green-500 hover:bg-green-600 text-white rounded-full px-5 py-4 shadow-xl">
-   💬 Order Now
-</a>
+
 </body>
 </html>
 
